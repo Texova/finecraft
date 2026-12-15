@@ -1,5 +1,5 @@
-const CACHE = 'finecraft-30b76aa5ef8f';
-const FILES = ["./","index.html","assets/index-D3iZcMTa.js","assets/index-CmgjIIpe.css","manifest.webmanifest","icon-180.png","icon-192.png","icon-512.png"];
+const CACHE = 'finecraft-fcea77bfc115';
+const FILES = ["./","index.html","assets/index-CJu8mUI3.js","assets/index-De0Oy59E.css","manifest.webmanifest","icon-180.png","icon-192.png","icon-512.png"];
 self.addEventListener('install', e => e.waitUntil(
   caches.open(CACHE).then(c => Promise.all(FILES.map(f => fetch(f, { cache: 'reload' }).then(r => { if (!r.ok) throw new Error(f + ' ' + r.status); return c.put(f, r); })))).then(() => self.skipWaiting())
 ));
